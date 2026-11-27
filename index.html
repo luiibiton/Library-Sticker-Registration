@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Sticker Registration</title>
+    <link rel="stylesheet" href="finaldesign.css">
+</head>
+<body class="home-page">
+
+    <img src="Library Sticker Registration (2).png"
+         alt="Library Watermark"
+         class="center-watermark">
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <img src="Logo.png" alt="CvSU Logo" class="logo">
+            <div class="logo-text">
+                <h2>Cavite State University</h2>
+                <p>Library Sticker Registration</p>
+            </div>
+        </div>
+        
+        <button class="btnLogin-popup" id="loginBtn">Login</button>
+    </header>
+
+    <!-- Welcome Content -->
+    <main class="welcome-content">
+        <div class="left-section">
+
+                <h1>
+                    Welcome to CvSU <br>
+                    <span>Library Sticker<br>
+                        Registration</span>
+                </h1>
+
+                <p class="par">
+                    The Temporary Registration System for Library Stickers
+                </p>
+
+                <div class="whatis">
+
+                    <h3>What is a Library Sticker?</h3>
+
+                    <p>
+                        The library sticker is required for students to enter the library.
+                        To reduce long queues during the library sticker registration period,
+                        this system aims to organize and schedule students' registration
+                        appointments. This will help manage the registration process, minimize
+                        waiting times, and provide students with a more convenient and
+                        efficient way to register for their library stickers.
+                    </p>
+
+                </div>
+
+                <p class="note">
+                    Note: The sticker is for CvSU Library use only.
+                </p>
+
+            </div>
+    </main>
+
+    <!-- Login Popup -->
+    <div class="wrapper" id="loginPopup">
+
+        <button class="close-popup" id="closePopup">&times;</button>
+
+        <!-- User Login -->
+        <div class="form-box login">
+            <h2>Login Here</h2>
+
+            <form id="userLoginForm">
+
+                <div class="input-box">
+    <span class="icon">
+        <ion-icon name="mail-outline"></ion-icon>
+    </span>
+
+    <input type="email" id="userEmail" placeholder=" " required>
+    <label>Enter CvSU Email Here</label>
+</div>
+
+<div class="input-box">
+    <span class="icon">
+        <ion-icon name="lock-closed-outline"></ion-icon>
+    </span>
+
+    <input type="password" id="userPassword" placeholder=" " required>
+    <label>Enter Password</label>
+</div>
+
+                <div class="remember-forgot">
+                    <label>
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+                </div>
+
+                <button type="submit" class="btn">
+                    Login
+                </button>
+
+                <div class="admin-link">
+                    <p>
+                        Admin?
+                        <a href="#" id="adminLink">Login Here</a>
+                    </p>
+                </div>
+            </form>
+        </div>
+
+        <!-- Admin Login -->
+        <div class="form-box admin-login">
+            <h2>Admin Login</h2>
+
+            <form id="adminLoginForm">
+
+                <div class="input-box">
+    <span class="icon">
+        <ion-icon name="person-outline"></ion-icon>
+    </span>
+
+    <input type="email" id="adminEmail" placeholder=" " required>
+    <label>Enter Admin CvSU Email</label>
+</div>
+
+<div class="input-box">
+    <span class="icon">
+        <ion-icon name="lock-closed-outline"></ion-icon>
+    </span>
+
+    <input type="password" id="adminPassword" placeholder=" " required>
+    <label>Enter Admin Password</label>
+</div>
+
+                <button type="submit" class="btn">
+                    Login as Admin
+                </button>
+
+                <div class="admin-link">
+                    <p>
+                        <a href="#" id="backToUser">
+                            Back to User Login
+                        </a>
+                    </p>
+                </div>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Ladislao N. Diwa Memorial Library</p>
+    </footer>
+
+    <script src="process.js"></script>
+    <script type="module"
+    src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js">
+</script>
+
+<script nomodule
+    src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js">
+</script>
+</body>
+</html>
