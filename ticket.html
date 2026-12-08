@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Ticket</title>
+    <link rel="stylesheet" href="finaldesign.css">
+</head>
+
+<body class="registration-page">
+
+    <img src="Library Sticker Registration (2).png"
+         alt="Library Watermark"
+         class="center-watermark">
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo-container">
+            <img src="Logo.png" alt="CvSU Logo" class="logo">
+
+            <div class="logo-text">
+                <h2>Cavite State University</h2>
+                <p>Library Sticker Registration</p>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html" id="homeLogoutBtn">Logout</a>
+        </nav>
+
+        <a href="registration.html" class="btnLogin-popup logout-btn">
+            Back
+        </a>
+
+    </header>
+
+    <!-- TICKET -->
+    <main class="registration-container">
+
+        <div class="registration-card">
+
+            <h2>My Schedule Ticket</h2>
+
+            <p class="registration-subtitle">
+                Your library sticker registration appointment details.
+            </p>
+
+            <div id="ticketDetails">
+
+                <h3>Student Information</h3>
+
+                <p>Full Name: <span id="studentName"></span></p>
+                <p>Student Number: <span id="studentNumber"></span></p>
+                <p>Course: <span id="course"></span></p>
+                <p>Year and Section: <span id="yearSection"></span></p>
+                <p>CvSU Email: <span id="email"></span></p>
+
+                <hr>
+
+                <h3>Appointment Details</h3>
+
+                <p>Appointment Date: <span id="appointmentDate"></span></p>
+                <p>Time Slot: <span id="appointmentTime"></span></p>
+                <p>Status: <span id="appointmentStatus"></span></p>
+
+            </div>
+
+            <div class="ticket-notes">
+                <p class="note registration-note">
+                    Note: This sticker is for CvSU Library use only.
+                </p>
+
+                <p class="note ticket">
+                    Please present this ticket at the library desk to claim your sticker.
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="ticket-footer">
+        <p>Ladislao N. Diwa Memorial Library</p>
+    </footer>
+
+    <script src="ticket.js"></script>
+
+</body>
+</html>

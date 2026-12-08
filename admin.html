@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Library Sticker Registration</title>
+    <link rel="stylesheet" href="finaldesign.css">
+</head>
+
+<body class="admin-page">
+
+    <img src="Library Sticker Registration (2).png"
+         alt="Library Watermark"
+         class="center-watermark">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo-container">
+            <img src="Logo.png" alt="CvSU Logo" class="logo">
+
+            <div class="logo-text">
+                <h2>Cavite State University</h2>
+                <p>Admin Dashboard — Library Sticker</p>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a href="schedule.html">Schedules</a>
+        </nav>
+        <a href="index.html" id="adminLogoutBtn" class="btnLogin-popup logout-btn">
+            Logout
+        </a>
+    </header>
+
+    <!-- ADMIN CONTENT -->
+    <main class="registration-container">
+        <div class="registration-card admin-card">
+
+            <h2>Registered Students</h2>
+
+            <p class="registration-subtitle">
+                Manage and verify student library sticker appointments.
+            </p>
+
+            <div id="adminTicketList"></div>
+
+            <button id="resetBtn" class="submit-registration reset-btn">
+                Reset / Clear All Records
+            </button>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="ticket-footer">
+        <p>Ladislao N. Diwa Memorial Library</p>
+    </footer>
+
+    <script src="admi.js"></script>
+</body>
+</html>

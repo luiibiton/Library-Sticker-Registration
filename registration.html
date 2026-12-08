@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="finaldesign.css">
+</head>
+<body class="registration-page">
+
+    <img src="Library Sticker Registration (2).png"
+         alt="Library Watermark"
+         class="center-watermark">
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <img src="Logo.png" alt="CvSU Logo" class="logo">
+            <div class="logo-text">
+                <h2>Cavite State University</h2>
+                <p>Library Sticker Registration</p>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a href="ticket.html">Ticket</a>
+            <a href="schedule.html">Schedules</a>
+        </nav>
+        <a href="index.html" class="btnLogin-popup logout-btn">
+            Logout
+        </a>
+    </header>
+
+    <!-- Registration Form -->
+    <main class="registration-container">
+
+        <div class="registration-card">
+            <h2>Student Registration</h2>
+            <p class="registration-subtitle">
+                Fill in your information and select your preferred schedule.
+            </p>
+
+            <form id="registrationForm">
+
+                <div class="registration-grid">
+
+                    <div class="field">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName"
+                               placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="studentNumber">Student Number</label>
+                        <input type="text" id="studentNumber"
+                               placeholder="Enter student number" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="course">Course</label>
+                        <input type="text" id="course"
+                               placeholder="Enter your course" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="yearSection">Year and Section</label>
+                        <input type="text" id="yearSection"
+                               placeholder="e.g. 1-1" required>
+                    </div>
+
+                    <div class="field full-field">
+                        <label for="registrationEmail">CvSU Email</label>
+                        <input type="email" id="registrationEmail"
+                               placeholder="Enter CvSU email" required>
+                    </div>
+
+                    <div class="field full-field">
+                        <label for="preferredDate">Preferred Date</label>
+                        <select id="preferredDate" required>
+                            <option value="">Select a date</option>
+                        </select>
+                    </div>
+
+                    <div class="field full-field">
+                        <label for="preferredTime">Preferred Time Slot</label>
+                        <select id="preferredTime" required disabled>
+                            <option value="">Select a time slot</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <p class="note registration-note">
+                    Note: The sticker is for CvSU Library use only.
+                </p>
+
+                <button type="submit" class="btn submit-registration">
+                    Submit Registration
+                </button>
+
+            </form>
+        </div>
+
+    </main>
+
+    <footer class="ticket-footer">
+        <p>Ladislao N. Diwa Memorial Library</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="registration.js"></script>
+</body>
+</html>
